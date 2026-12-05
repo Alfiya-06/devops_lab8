@@ -57,23 +57,23 @@ curl -s [http://127.0.0.1:8000/metrics](http://127.0.0.1:8000/metrics) | grep -E
 
 Состояние контейнеров стека мониторинга (`docker compose ps`):
 
-![Состояние контейнеров стека мониторинга](screenshots/01-compose-ps.png)
+![Состояние контейнеров стека мониторинга](скриншоты/01-compose-ps.png)
 
 Проверка HTTP-статуса приложения и метрики `view_count`:
 
-![Проверка HTTP-статуса приложения и метрики view_count](screenshots/02-curl-metrics.png)
+![Проверка HTTP-статуса приложения и метрики view_count](скриншоты/02-curl-metrics.png)
 
 Таблица результатов HTTP-проверок (`HTTP Probe Overview`):
 
-![Таблица результатов HTTP-проверок](screenshots/03-http-probe-overview.png)
+![Таблица результатов HTTP-проверок](скриншоты/03-http-probe-overview.png)
 
 Графики длительности проверок и пользовательская панель `Visits per second`:
 
-![Графики длительности проверок и панель Visits per second](screenshots/04-visits-per-second.png)
+![Графики длительности проверок и панель Visits per second](скриншоты/04-visits-per-second.png)
 
 Содержимое каталога проекта и статус Git:
 
-![Содержимое каталога проекта и статус Git](screenshots/05-dir-git.png)
+![Содержимое каталога проекта и статус Git](скриншоты/05-dir-git.png)
 
 ## Вывод
 
